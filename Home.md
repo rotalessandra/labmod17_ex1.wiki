@@ -34,9 +34,11 @@ In modo del tutto analogo al punto 7 ho creato l'oggetto (a partire dal loop fin
 
 ## 10. Modellazione della punta
 Ho ruotato, seguendo l'immagine di riferimento, il loop finale del solido per la modellazione della punta.
+![](https://raw.githubusercontent.com/rotalessandra/labmod17_ex1/master/img/tutorial/passaggio%2011.PNG)
 
 ## 11. Modellazione finale della punta
 Per dare la sua forma definitiva alla punta ho unito i vertici del loop superiore.
+![](https://raw.githubusercontent.com/rotalessandra/labmod17_ex1/master/img/tutorial/passaggio%2012.PNG)
 
 ## 12. Arrotondamento parte finale del portapunta e della punta stessa
 Modellando i vertici ho arrotondato la parte finale del portapunta e la base della punta dell'evidenziatore.
