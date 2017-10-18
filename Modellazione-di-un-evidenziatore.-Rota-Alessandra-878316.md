@@ -45,6 +45,6 @@ Modellando i vertici ho arrotondato la parte finale del portapunta e la base del
 ![](https://raw.githubusercontent.com/rotalessandra/labmod17_ex1/master/img/tutorial/passaggio%2013.PNG)
 
 ## 13. Assemblaggio dell'evidenziatore nelle sue tre parti
-Ho unito corpo principale, portapunta e punta dell'oggetto modellato a formare il mio evidenziatore finale. Ho infine reso visibile (_unfizeen all_) le basi del corpo centrale che all'inizio avevo nascosto.
+Ho unito corpo principale, portapunta e punta dell'oggetto modellato a formare il mio evidenziatore finale. Ho infine reso visibile (_unfrezee all_) le basi del corpo centrale che all'inizio avevo nascosto.
 ![](https://raw.githubusercontent.com/rotalessandra/labmod17_ex1/master/img/tutorial/passaggio%2014.PNG)
 
