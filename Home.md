@@ -1,0 +1,26 @@
+# MODELLAZIONE DI UN EVIDENZIATORE
+## 1. Inserimento dell'immagine di riferimento
+
+## 2. Inserimento di un cilindro a 8 facce
+La modellazione di questo oggetto si basa su di un parallelepipedo a base ottagonale.
+
+## 3. Nascondimento momentaneo delle basi del solido.
+
+## 4. Modellazione corpo principale
+Ho per prima cosa "appiattito" con il comando _scale_ (e con selezionati i vertici) due basi opposte del parallelepipedo: così facendo ho ottenuto la matrice formale su cui è costituito l'intero oggetto.
+
+## 5. Ristringimento della basa del corpo principale
+Con il comando _scale_ (dopo aver selezionato l'intero loop della base inferiore), ho diminuito le dimensioni della base inferiore per conferire la forma di "tronco di cono" a base esagonale.
+
+## 6. Applicazione del TurboSmooth
+
+## 7. Creazione solido per la modellazione del "portapunta"
+Per cominciare la modellazione del portapunta ho aggiunto un loop vicino alla base superiore del corpo centrale e ho copiato i poligoni che mi si sono formati accanto al corpo finora modellato. Ho estruso il perimetro della base superiore per ottenere un nuovo parallelepipedo con la stessa altezza del portapunta in foto. Ho aggiunto 6 loop orizzontali al nuovo corpo ottenuto.
+
+## 8. Modellazione portapunta
+Ho scalato ognuno dei 6 loop creati precedentemente in maniera graduale.
+
+## 9. Creazione solido per la modellazione della punta 
+In modo del tutto analogo al punto 7 ho creato l'oggetto (a partire dal loop finale del portapunta) da cui iniziare la modellazione della punta dell'evidenziatore. Questa volta prima di eseguire l'estrusione ho scalato il loop interessato in quanto per poter essere contenuta, la punta ha un diametro inferiore al portapunta.
+
+10. 
